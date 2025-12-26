@@ -22,6 +22,7 @@ namespace tpsrch_lab.Services
 
             string choice = Console.ReadLine();
             string baseFileName = "Cycle_Export_" + DateTime.Now.ToString("yyyyMMdd_HHmmss"); // Унікальне ім'я файлу
+
             bool success = false;
 
             switch (choice)
