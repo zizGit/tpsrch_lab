@@ -26,13 +26,14 @@ namespace tpsrch_lab
                 Console.WriteLine("1. Редагувати клітинку");
                 Console.WriteLine("2. Додати рядок");
                 Console.WriteLine("3. Додати стовпець");
-                Console.WriteLine("4. Зберегти у файл");
-                Console.WriteLine("5. Завантажити з файлу");
+                Console.WriteLine("4. Зберегти у файл (JSON)");
+                Console.WriteLine("5. Завантажити з файлу (JSON)");
                 Console.WriteLine("6. Перейменувати рядок");
                 Console.WriteLine("7. Перейменувати стовпець");
                 Console.WriteLine("8. Видалити рядок");
                 Console.WriteLine("9. Видалити стовпець");
                 Console.WriteLine("10. Змінити колір комірки");
+                Console.WriteLine("11. Експорт таблиці");
                 Console.WriteLine("0. Вихід");
 
                 Console.Write("\nОберіть дію: ");
@@ -50,6 +51,7 @@ namespace tpsrch_lab
                     case "8": TableService.RemoveRow(table); break;
                     case "9": TableService.RemoveColumn(table); break;
                     case "10": TableService.EditCellColor(table); break;
+                    case "11": ExportService.ExportTable(table); break;
                     case "0": return;
                     default:
                         Console.WriteLine("Error");
